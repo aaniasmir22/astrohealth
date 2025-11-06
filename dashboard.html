@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AstroHealth Mission Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 AstroHealth Mission Control</h1>
+        <p class="subtitle">Real-time astronaut health monitoring</p>
+
+        <div class="grid">
+            <div class="card" id="hr-card">
+                <h2>❤️ Heart Rate</h2>
+                <p id="heartRate">-- bpm</p>
+            </div>
+            <div class="card">
+                <h2>🩸 SpO₂</h2>
+                <p id="spo2">-- %</p>
+            </div>
+            <div class="card">
+                <h2>🌡️ Temperature</h2>
+                <p id="temperature">-- °C</p>
+            </div>
+            <div class="card">
+                <h2>💪 Muscle Activity</h2>
+                <p id="muscleActivity">-- %</p>
+            </div>
+            <div class="card">
+                <h2>🔋 Battery</h2>
+                <p id="battery">-- %</p>
+            </div>
+        </div>
+
+        <p class="timestamp">Last updated: <span id="timestamp">--</span></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>
